@@ -10,14 +10,19 @@ A lightweight, cross-platform PyBullet physics simulator for the Unitree Go1 qua
 Key Features
 
 • Gazebo-Accurate Physics: 1000 Hz physics loop, foot friction (mu = 0.6), body friction (mu = 0.2), contact stiffness (1e6), local foot contact force sensors (foot_contact_plugin), and 3D ground reaction force vectors (draw_force_plugin).
+
 • Native free-dog-sdk Compatibility: Drop-in replacement for UDP communication (PyBulletConnection), supporting lowCmd and lowState byte packets out of the box.
+
 • Real-Time Physics Control Panel: Live GUI window to adjust gravity, surface/foot friction, payload mass, restitution, apply external pushes, spawn obstacles, and test presets (Ice, Moon, Air Hang).
+
 • Joint & Axis Visualizer: Interactive window with per-leg checkboxes to display live (X, Y, Z) coordinates, joint spheres, and local 3D coordinate axes on the trunk and every leg joint.
+
 • Included Motion Demos: Trot gait (run_trot_demo.py), Waltz dance (run_waltz_demo.py), Boston Dynamics-style Fouetté with IMU balance (run_fouette_demo.py), and Sitting pose (run_sit_demo.py).
 
 Credits & Upstream Sources
 
 This project builds upon two open-source repositories:
+
 1. free-dog-sdk — Python implementation of the Unitree binary UDP communication protocol (ucl).
 2. unitree_ros — Official URDF descriptions, Gazebo physics parameters, and 3D .dae meshes for Unitree robots.
 
@@ -74,6 +79,7 @@ Customizing Default Gazebo Physics
 
 You can edit the default physics parameters at the top of sim/pybullet_connection.py inside the GAZEBO_PHYSICS_DEFAULTS dictionary:
 python
+'''
 GAZEBO_PHYSICS_DEFAULTS = {
     "gravity_z": -9.81,
     "spawn_z": 0.34,
@@ -81,7 +87,7 @@ GAZEBO_PHYSICS_DEFAULTS = {
     "foot_friction": 0.6,
     "body_friction": 0.2,
     "plane_friction": 1.0,
-    ...
+'''
 }
 Use code with caution.
 
