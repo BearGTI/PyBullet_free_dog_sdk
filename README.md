@@ -56,23 +56,32 @@ Download diagram SVG
 4. Install Python Dependencies
 
 Make sure you have Python 3.9–3.12 installed (with tkinter enabled), then install pybullet and numpy:
+
 bash
+
 pip install numpy pybullet
+
 Use code with caution.
 
 Usage
 
 Navigate to the sim directory and run any demo script:
+
 bash
+
 cd sim
 
 # Run the trot gait with real-time physics & joint visualizer windows
 python run_trot_demo.py
 
 # Other included demos:
+
 python run_waltz_demo.py     # 3/4 Waltz dance
+
 python run_fouette_demo.py   # Single-leg balance & fouetté turn with IMU stabilization
+
 python run_sit_demo.py       # Smooth sitting transition
+
 Use code with caution.
 
 Customizing Default Gazebo Physics
