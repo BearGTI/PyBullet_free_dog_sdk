@@ -2,8 +2,6 @@
 Simulator for free dog sdk
 
 
-# PyBullet_free_dog_sdk
-
 **Unitree Go1 PyBullet Simulator (Gazebo Physics + `free-dog-sdk` Bridge)**
 
 A lightweight, cross-platform PyBullet physics simulator for the **Unitree Go1** quadruped robot. It replicates the physics parameters, contact dynamics, and 1000 Hz simulation step from the official **Unitree ROS / Gazebo** stack while speaking the exact 807-byte binary `lowCmd` / `lowState` protocol of **`free-dog-sdk`** — allowing you to test gaits, balance controllers, and dances on Windows, Linux, or macOS without installing ROS or Ubuntu.
