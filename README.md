@@ -57,7 +57,6 @@ Download diagram SVG
 
 Make sure you have Python 3.9–3.12 installed (with tkinter enabled), then install pybullet and numpy:
 
-bash
 
 pip install numpy pybullet
 
