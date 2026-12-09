@@ -57,16 +57,9 @@ Download diagram SVG
 
 Make sure you have Python 3.9–3.12 installed (with tkinter enabled), then install pybullet and numpy:
 
-
 pip install numpy pybullet
 
-Use code with caution.
-
-Usage
-
 Navigate to the sim directory and run any demo script:
-
-bash
 
 cd sim
 
@@ -86,8 +79,8 @@ Use code with caution.
 Customizing Default Gazebo Physics
 
 You can edit the default physics parameters at the top of sim/pybullet_connection.py inside the GAZEBO_PHYSICS_DEFAULTS dictionary:
-python
-'''
+'''python
+
 GAZEBO_PHYSICS_DEFAULTS = {
     "gravity_z": -9.81,
     "spawn_z": 0.34,
