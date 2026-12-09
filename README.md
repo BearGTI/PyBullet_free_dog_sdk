@@ -44,7 +44,7 @@ Place the **`Sim`** folder from this repository directly into the **root directo
    git clone https://github.com
    ```
 2. Navigate to `unitree_ros/robots/go1_description/meshes/`.
-3. Copy all `.dae` mesh files (`trunk.dae`, `hip.dae`, `thigh.dae`, `thigh_mirror.dae`, `calf.dae`, `depthCamera.dae`, `ultraSound.dae`) into your **`free-dog-sdk/Sim/`** folder.
+3. Copy meshes/ folder into your **`free-dog-sdk/Sim/`** folder.
 
 Your final directory structure should look like this:
 ```text
@@ -57,13 +57,7 @@ free-dog-sdk/
     ├── leg_visualizer.py
     ├── obstacles.py
     ├── go1.urdf
-    ├── trunk.dae                 # Copied from unitree_ros
-    ├── hip.dae                   # Copied from unitree_ros
-    ├── thigh.dae                 # Copied from unitree_ros
-    ├── thigh_mirror.dae          # Copied from unitree_ros
-    ├── calf.dae                  # Copied from unitree_ros
-    ├── depthCamera.dae           # Copied from unitree_ros
-    ├── ultraSound.dae            # Copied from unitree_ros
+    ├── meshes/ # From Unitree_ros
     ├── run_trot_demo.py
     ├── run_waltz_demo.py
     ├── run_fouette_demo.py
