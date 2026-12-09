@@ -84,4 +84,4 @@ GAZEBO_PHYSICS_DEFAULTS = {
     ...
 }
 Use code with caution.
-Нужно ли добавить ещё что-то в README — например, команду копирования мешей для PowerShell/Bash или раздел с решением частых ошибок при запуске?
+
