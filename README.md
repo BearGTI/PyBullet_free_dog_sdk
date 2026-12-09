@@ -33,8 +33,8 @@ git clone https://github.com
 cd free-dog-sdk
 ```
 
-### 2. Add the `sim` Folder
-Place the **`sim`** folder from this repository directly into the **root directory of `free-dog-sdk`**.
+### 2. Add the `Sim` Folder
+Place the **`Sim`** folder from this repository directly into the **root directory of `free-dog-sdk`**.
 
 ### 3. Download Go1 3D Meshes from `unitree_ros`
 > **Note:** Due to file size limits on GitHub, the 3D `.dae` mesh files could not be uploaded to this repository and must be copied from the official [`unitree_ros`](https://github.com/unitreerobotics/unitree_ros) repository.
@@ -44,7 +44,7 @@ Place the **`sim`** folder from this repository directly into the **root directo
    git clone https://github.com
    ```
 2. Navigate to `unitree_ros/robots/go1_description/meshes/`.
-3. Copy all `.dae` mesh files (`trunk.dae`, `hip.dae`, `thigh.dae`, `thigh_mirror.dae`, `calf.dae`, `depthCamera.dae`, `ultraSound.dae`) into your **`free-dog-sdk/sim/`** folder.
+3. Copy all `.dae` mesh files (`trunk.dae`, `hip.dae`, `thigh.dae`, `thigh_mirror.dae`, `calf.dae`, `depthCamera.dae`, `ultraSound.dae`) into your **`free-dog-sdk/Sim/`** folder.
 
 Your final directory structure should look like this:
 ```text
@@ -52,7 +52,7 @@ free-dog-sdk/
 ├── ucl/                          # From Bin4ry/free-dog-sdk
 ├── example_position(lowlevel).py # From Bin4ry/free-dog-sdk
 ├── example_walk(highlevel).py    # From Bin4ry/free-dog-sdk
-└── sim/                          # Placed in the root of free-dog-sdk
+└── Sim/                          # Placed in the root of free-dog-sdk
     ├── pybullet_connection.py
     ├── leg_visualizer.py
     ├── obstacles.py
@@ -81,10 +81,10 @@ pip install numpy pybullet
 
 ## Usage
 
-Navigate to the `sim` directory and run any demo script:
+Navigate to the `Sim` directory and run any demo script:
 
 ```bash
-cd sim
+cd Sim
 
 # Run the trot gait with real-time physics & joint visualizer windows
 python run_trot_demo.py
@@ -96,7 +96,7 @@ python run_sit_demo.py       # Smooth sitting transition
 ```
 
 ### Customizing Default Gazebo Physics
-You can edit the default physics parameters at the top of `sim/pybullet_connection.py` inside the `GAZEBO_PHYSICS_DEFAULTS` dictionary:
+You can edit the default physics parameters at the top of `Sim/pybullet_connection.py` inside the `GAZEBO_PHYSICS_DEFAULTS` dictionary:
 ```python
 GAZEBO_PHYSICS_DEFAULTS = {
     "gravity_z": -9.81,
