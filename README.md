@@ -88,7 +88,7 @@ GAZEBO_PHYSICS_DEFAULTS = {
     "foot_friction": 0.6,
     "body_friction": 0.2,
     "plane_friction": 1.0,
-'''
 }
+'''
 Use code with caution.
 
